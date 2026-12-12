@@ -206,6 +206,13 @@ var customers = [
     phone: "( +91 ) 77759 81317",
     transporter: "Jaggi Goods Carrier",
     gst: "",
+  },
+   {
+    name: "Akshay Offset",
+    address: "Ahilyanagar",
+    phone: "(+91) 98901 11142",
+    transporter: "Jaggi Goods Carrier",
+    gst: "",
   }
 
   // Add more customers as needed
