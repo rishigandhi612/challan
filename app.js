@@ -212,7 +212,7 @@ var customers = [
     address: "Ahilyanagar",
     phone: "(+91) 98901 11142",
     transporter: "Jaggi Goods Carrier",
-    gst: "",
+    gst: "27",
   }
 
   // Add more customers as needed
